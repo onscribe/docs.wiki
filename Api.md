@@ -1,4 +1,3 @@
-
 More info on how to authenticate before you make API requests, [at the authentication page](./Auth).
 
 ## Version
@@ -17,7 +16,6 @@ These are the main endpoints available:
 ### Users
 
 All endpoints are under the ```user``` namespace. 
-
 ```
 /user/:id
 ```
@@ -25,5 +23,6 @@ All endpoints are under the ```user``` namespace.
 ### Subscriptions
 
 All endpoints are under the ```sub``` namespace. 
-
-/sub
+```
+/sub/:id
+```
