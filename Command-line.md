@@ -1,0 +1,1 @@
+There's a command-line interface, [available as a separate repo](http://github.com/onscribe/cli).
