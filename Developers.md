@@ -1,5 +1,5 @@
 Technical info how to integrate onscribe
 
-* [Authentication](./Auth)
-* [API](./Api)
-* [Command Line](./Command-line)
+* [Authentication](./authentication)
+* [API](./api)
+* [Command Line](./command-line)
