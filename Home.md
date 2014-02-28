@@ -2,6 +2,7 @@ Onscribe provides an easy way to add subscriptions as an add-on to any existing 
 
 ## Table of Contents
 
+* [Getting Started](./introduction)
 * [Providers](./providers)
 * [Products](./products)
 
