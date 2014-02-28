@@ -3,7 +3,7 @@ Onscribe is meant to provide an easy way to add subscriptions as a free addon to
 ## Table of Contents
 
 * Prerequisites
-* Authentication
+* [Authentication](./authentication)
 
 
 
