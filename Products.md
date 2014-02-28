@@ -1,0 +1,1 @@
+Products are meant to be subscription plans, each with a recurring payment. 
