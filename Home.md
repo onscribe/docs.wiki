@@ -3,8 +3,8 @@ Onscribe provides an easy way to add subscriptions as an add-on to any existing 
 ## Table of Contents
 
 * [Getting Started](./introduction)
-* [Providers](./providers)
-* [Products](./products)
+* [Adding Providers](./providers)
+* [Creating Products](./products)
 
 
 Looking for the developer's manual? [Click here](./developers)
