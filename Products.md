@@ -1,1 +1,1 @@
-Products are meant to be subscription plans, each with a recurring payment. 
+Products are subscription plans, meant to have a recurring cycle. 
