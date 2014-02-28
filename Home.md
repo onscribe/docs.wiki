@@ -6,3 +6,5 @@ Onscribe provides an easy way to add subscriptions as an add-on to any existing 
 * [Providers](./providers)
 * [Products](./products)
 
+
+Looking for the developer's manual? [Click here](./developers)
