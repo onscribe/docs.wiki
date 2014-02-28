@@ -1,4 +1,4 @@
-Onscribe provides an easy way to add subscriptions as a free add-on to any existing website. 
+Onscribe provides an easy way to add subscriptions as an add-on to any existing website. 
 
 ## Table of Contents
 
