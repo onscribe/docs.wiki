@@ -14,6 +14,8 @@ That's why we created Onscribe.
 
 Onscribe takes the pain out of setting up payment gateways and makes it a snap for you to add subscription buttons to your site, blog, app or online game.
 
+Plus, we aggregate all the major payment providers including Paypal, Google Wallet and Facebook Credits, to make it even easier for your audience to give you the credit you deserve.
+
 ## Table of Contents
 
 * [Getting Started](./introduction)
