@@ -1,4 +1,18 @@
-Onscribe provides an easy way to add subscriptions as an add-on to any existing website. 
+Onscribe provides an easy way to add subscriptions as an add-on to any existing website.
+
+Whether you're a writer or an artist or both, you work hard producing your content. And though it might be a labour of love, you deserve to get paid for your efforts.
+
+Research shows that many users are happy to pay for premium content, especially when they know that it may cease to be available if it's not supported.
+
+Big players like newspapers have successful subscription models for their premium content.
+
+But as a small company or individual, how can you get paid for your valuable content without having to mess with payment gateways and complicated APIs?
+
+### We love what you do, and we want you to keep doing it 
+
+That's why we created Onscribe.
+
+Onscribe takes the pain out of setting up payment gateways and makes it a snap for you to add subscription buttons to your site, blog, app or online game.
 
 ## Table of Contents
 
