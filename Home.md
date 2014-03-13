@@ -8,7 +8,7 @@ Big players like newspapers have successful subscription models for their premiu
 
 But as a small company or individual, how can you get paid for your valuable content without having to mess with payment gateways and complicated APIs?
 
-### We love what you do,____ and we want you to keep doing it 
+### We love what you do, and we want you to keep doing it 
 
 That's why we created Onscribe.
 
