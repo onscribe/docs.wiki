@@ -1,4 +1,6 @@
-### Onscribe provides an easy way to add subscriptions to any existing website.
+### Online subscriptions made simple
+
+####Onscribe provides an easy way to add subscriptions to any existing website.
 
 Whether you're a writer or an artist or both, you work hard producing your content. And though it might be a labour of love, you deserve to get paid for your efforts.
 
