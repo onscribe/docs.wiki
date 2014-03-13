@@ -1,9 +1,3 @@
-## Table of Contents
-
-* [Getting Started](./introduction)
-* [Adding Providers](./providers)
-* [Creating Products](./products)
-
 ### Onscribe provides an easy way to add subscriptions to any existing website.
 
 Whether you're a writer or an artist or both, you work hard producing your content. And though it might be a labour of love, you deserve to get paid for your efforts.
@@ -21,5 +15,11 @@ That's why we created Onscribe.
 Onscribe takes the pain out of setting up payment gateways and makes it a snap for you to add subscription buttons to your site, blog, app or online game.
 
 Plus, we aggregate all the major payment providers including Paypal, Google Wallet and Facebook Credits, to make it even easier for your audience to give you the credit you deserve.
+
+## Table of Contents
+
+* [Getting Started](./introduction)
+* [Adding Providers](./providers)
+* [Creating Products](./products)
 
 Looking for the developer's manual? [Click here](./developers)
