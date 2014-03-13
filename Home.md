@@ -16,15 +16,10 @@ Onscribe takes the pain out of setting up payment gateways and makes it a snap f
 
 Plus, we aggregate all the major payment providers including Paypal, Google Wallet and Facebook Credits, to make it even easier for your audience to give you the credit you deserve.
 
-<div>
-
 ## Table of Contents
 
 * [Getting Started](./introduction)
 * [Adding Providers](./providers)
 * [Creating Products](./products)
-
-</div>
-
 
 Looking for the developer's manual? [Click here](./developers)
