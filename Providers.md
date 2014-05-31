@@ -9,7 +9,7 @@ When you're ready, read the [Setup Guide](./providers:-setup-paypal)
 
 ## Google Wallet
 
-To use Google's own payment solution you'll need a ***Merchant Account*** for Google Wallet. 
+To use Google's own payment solution you'll need a **Merchant Account** for [Google Wallet](http://wallet.google.com/merchant). 
 
-Continue reading the [Setup Guide](./providers:-setup-paypal)
+Continue reading the [Setup Guide](./providers:-setup-google)
 
