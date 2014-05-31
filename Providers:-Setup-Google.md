@@ -7,5 +7,5 @@ After you signup you can get your API credentials by visiting the same page.
 
 ![Checkout settings](http://cdn.onscri.be/media/docs/google-checkout_settings.png)
 
-***Important:*** Set the ***Postback URL*** to ```https://onscri.be/order/update/google``` so Onscribe receives updates on your subscriptions. If this is not in place users might be **able** to access your content without a valid subscription.
+***Important:*** Set the **Postback URL** to ```https://onscri.be/order/update/google``` so Onscribe receives updates on your subscriptions. If this is not in place users might be **able** to access your content without a valid subscription.
 
