@@ -1,2 +1,1 @@
-
-![](http://cdn.onscri.be/media/docs/google-checkout_settings.png)
+![Top menu option](http://cdn.onscri.be/media/docs/paypal-top_menu.png)
