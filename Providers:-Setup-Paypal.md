@@ -12,7 +12,7 @@ Clicking on the last option of the side menu will reveal the option for the API 
 
 ![Top menu option](http://cdn.onscri.be/media/docs/paypal-selling_tools.png)
 
-There you'll be presented with two different types of authenitcation. Onscribe uses the _API Signature_ type:
+There you'll be presented with two different types of authenitcation. Onscribe uses the ***API Signature*** type:
 
 ![Top menu option](http://cdn.onscri.be/media/docs/paypal-api_access.png)
 
