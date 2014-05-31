@@ -1,10 +1,10 @@
-***Note*** To access some of the features outlined below you'll need to have a ***Verified Business** account. 
+***Note:*** To access some of the features outlined below you'll need to have a **Verified Business** account. 
 
 From your Paypal dashboard, go to the "Business Info" page from the top menu
 
 ![Top menu option](http://cdn.onscri.be/media/docs/paypal-top_menu.png)
 
-There you'll find your ***Merchant ID***, among your other private info. 
+There you'll find your **Merchant ID**, among your other private info. 
 
 ![Top menu option](http://cdn.onscri.be/media/docs/paypal-business_info.png)
 
