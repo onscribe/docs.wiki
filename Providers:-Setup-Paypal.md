@@ -1,4 +1,4 @@
-***Note:*** To access some of the features outlined below you'll need to have a **Verified Business** account. 
+***Note:*** To take advantage of subscriptions and access the features outlined below you'll need to have a **Verified Business** account. 
 
 From your Paypal dashboard, go to the "Business Info" page from the top menu
 
@@ -16,7 +16,7 @@ There you'll be presented with two different types of authenitcation. Onscribe u
 
 ![Top menu option](http://cdn.onscri.be/media/docs/paypal-api_access.png)
 
-Clicking the link will reveal your private credentials. Although these credentials are not necessary for creating a subscription but essential for advanced options for your users. If not present in your provider details, your users will not be able to cancel the subscription through the Onscribe UI. 
+Clicking the link will reveal your private credentials. Although these credentials are not necessary for creating a subscription, they are essential for advanced actions for your users. For example, if not present in your provider details, your users will not be able to cancel the subscription through the Onscribe UI. 
 
 ![Top menu option](http://cdn.onscri.be/media/docs/paypal-api_signature.png)
 
