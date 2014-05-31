@@ -20,5 +20,5 @@ Clicking the link will reveal your private credentials. Although these credentia
 
 ![Top menu option](http://cdn.onscri.be/media/docs/paypal-api_signature.png)
 
-If at any point you want to stop using Onscribe you can reset the API credentials from this same screen. 
+If at any point you want to stop using Onscribe you can reset the API credentials from this same screen, by using the _Remove_ option. 
 
