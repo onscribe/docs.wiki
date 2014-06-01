@@ -1,4 +1,4 @@
-**Note:** The Onscribe API is __not__ officially released yet. All features described below are unstable and under development. Use at your own risk!
+**Note:** The Onscribe API is __NOT__ officially released yet. All features described below are unstable and under development. Use at your own risk!
 
 Technical info how to integrate onscribe
 
