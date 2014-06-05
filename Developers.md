@@ -7,4 +7,4 @@ Technical info how to integrate onscribe
 * [API](./api)
 * [Authentication](./api:-authentication)
 * [JavaScript Client](./client)
-* [Command Line](./command-line)
+* [Command Line](./developers:-command-line)
