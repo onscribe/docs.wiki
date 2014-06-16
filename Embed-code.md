@@ -1,0 +1,1 @@
+Info how to use the embed code on your website
