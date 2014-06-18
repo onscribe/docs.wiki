@@ -22,6 +22,8 @@ Note: If you have not setup any providers you will see the following:
 
 Whilst it is possible to setup a product without Providers, people will not be able to subscribe to your products. It is possible to come back after you have created a product and add a provider or providers later.
 
+To learn how to setup Providers read the [Setup Guide](./providers:-setup-paypal)
+
 ### About Products
 
 Products are subscription plans, meant to have a recurring cycle. Therefore all products must have a frequency of billing. Currently Onscribe supports monthly and yearly subscriptions. 
