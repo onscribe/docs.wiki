@@ -8,7 +8,7 @@ Enter the details for your new product:
 
 ![Products tab](http://cdn.onscri.be/media/docs/new-product-2.png)
 
-For the Product Title and Short Description, click in the content editable field and replace the dummy text with your details.
+For the Product Title and Short Description, click in the content editable fields and replace the dummy text with your details.
 
 For the "Amount" enter the dollar value only without the currency symbol.
 
@@ -22,7 +22,7 @@ Note: If you have not setup any providers you will see the following:
 
 Whilst it is possible to setup a product without Providers, people will not be able to subscribe to your products. It is possible to come back after you have created a product and add a provider or providers later.
 
-To learn how to setup Providers read the [Setup Guide](./providers)
+To learn how to setup Providers read the [Setup Guide](./providers).
 
 ### About Products
 
