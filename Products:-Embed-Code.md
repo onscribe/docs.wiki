@@ -1,1 +1,5 @@
-Info how to use the embed code on your website
+The JavaScript is the easiest method to 
+
+Insert the JavaScript file 
+```
+<script type="text/javascript" src="https://onscri.be/embed.js">
