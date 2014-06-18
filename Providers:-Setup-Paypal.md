@@ -1,4 +1,4 @@
-# Providers: Setup Paypal
+## Providers: Setup Paypal
 
 ***Note:*** To take advantage of subscriptions and access the features outlined below you'll need to have a **Verified Business** account. 
 
