@@ -9,9 +9,22 @@ Prefix for all endpoints:
 https://onscri.be/api/v1
 ```
 
+In all 
+
+
 ## Endpoints
 
 These are the main endpoints available: 
+
+### Products
+
+All endpoints are under the ```product``` namespace. 
+```
+/product/:id
+```
+
+Collections:
+/product/subscriptions/:id
 
 ### Users
 
@@ -19,6 +32,9 @@ All endpoints are under the ```user``` namespace.
 ```
 /user/:id
 ```
+
+/user/products/:id/
+
 
 ### Subscriptions
 
