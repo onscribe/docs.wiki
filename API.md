@@ -19,22 +19,41 @@ These are the main endpoints available:
 ### Products
 
 All endpoints are under the ```product``` namespace. 
+
+#### Model
+
 ```
 /product/:id
 ```
+#### Collections
 
-Collections:
-/product/subscriptions/:id
+
+/product/:id/subs
+
 
 ### Users
+
+#### Model
 
 All endpoints are under the ```user``` namespace. 
 ```
 /user/:id
 ```
+where ```id``` is the id of the user
 
-/user/products/:id/
+#### Collections
 
+As an extension of the user namespace you can request user related collections. 
+
+To request a user's products:
+
+```
+/user/:id/products
+```
+To request a user's subscriptions:
+```
+/user/:id/subs
+```
 
 ### Subscriptions
 
