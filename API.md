@@ -9,8 +9,6 @@ Prefix for all endpoints:
 https://onscri.be/api/v1
 ```
 
-In all 
-
 
 ## Endpoints
 
