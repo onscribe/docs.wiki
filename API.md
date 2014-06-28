@@ -27,9 +27,9 @@ All endpoints are under the ```product``` namespace.
 ```
 #### Collections
 
-
+```
 /product/:id/subs
-
+```
 
 ### Users
 
