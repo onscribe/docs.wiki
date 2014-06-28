@@ -58,6 +58,10 @@ To request a user's subscriptions:
 ### Subscriptions
 
 All endpoints are under the ```sub``` namespace. 
+
+Only the owner of the product or the user that has subscribed has access to this information.
+
+To get the details of a subscription:
 ```
 /sub/:id
 ```
