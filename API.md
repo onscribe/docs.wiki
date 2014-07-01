@@ -19,15 +19,20 @@ These are the main endpoints available:
 All endpoints are under the ```product``` namespace. 
 
 #### Model
-
+In regular OAuth2, the product is the connected entity - you get its details by simply calling: 
+```
+/product
+```
+On the CLI, where authentication is on a user level, To get the details of any (personal) product, append its id 
 ```
 /product/:id
 ```
 #### Collections
-
+To list the subscribers of a product
 ```
 /product/:id/subs
 ```
+Where ```id`` is the _common_ id of the product. 
 
 ### Users
 
