@@ -1,11 +1,13 @@
 ### Regular icons
 
-This is the default presentation, with no options customized.
+This is the default presentation, with no options customized
 ```
 <div class="onscribe" data-product="f66aedd6c5d6ea7a0fd3b7d2ec329727"></div>
 ```
 
 ### Small icons
+
+For smaller icons use the class ```small-icons```
 ```
 <div class="onscribe small-icons" data-product="f66aedd6c5d6ea7a0fd3b7d2ec329727"><!-- --></div>
 ```
