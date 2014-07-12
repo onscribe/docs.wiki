@@ -1,3 +1,5 @@
+You can customize the subscription buttons to look in a variety of ways, so you can choose the one that may better fit your website design.
+
 ### Regular icons
 
 This is the default presentation, with no options customized
