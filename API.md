@@ -1,4 +1,4 @@
-More info on how to authenticate before you make API requests, [at the authentication page](./Auth).
+More info on how to authenticate before you make API requests, [at the authentication page](./API:-Authentication).
 
 ## Version
 
