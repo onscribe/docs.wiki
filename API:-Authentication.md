@@ -1,4 +1,7 @@
 Onscribe uses OAuth2 for authentication. 
+Note that there is application
+* On the CLI, where authentication is on a user level
+* On the CLI, where authentication is on a user level
 
 OAuth2 is a protocol that lets external apps request authorization to private details in an Onscribe product without getting their password. This is preferred over Basic Authentication because tokens can be limited to specific types of data, and can be revoked by users at any time.
 
