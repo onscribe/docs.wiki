@@ -135,5 +135,4 @@ The following endpoints are intentionally not implemented, as their application 
 ```
 /user/:id/providers
 /users
-/providers
 ```
