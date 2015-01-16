@@ -1,11 +1,14 @@
-Onscribe uses OAuth2 for authentication. 
-Note that there is application
-* On the CLI, where authentication is on a user level
-* On the CLI, where authentication is on a user level
-
-OAuth2 is a protocol that lets external apps request authorization to private details in an Onscribe product without getting their password. This is preferred over Basic Authentication because tokens can be limited to specific types of data, and can be revoked by users at any time.
+Onscribe uses OAuth2 for authentication. OAuth2 is a protocol that lets external apps request authorization to private details in an Onscribe product without getting their password. This is preferred over Basic Authentication because tokens can be limited to specific types of data, and can be revoked by users at any time.
 
 All developers need to register their application before getting started. A registered OAuth application is assigned a unique Client ID and Client Secret. The Client Secret should not be shared.
+
+Note that there are three different levels of authentication you can use:
+* User Auth, which returns a user-specific token for your client app
+* Application Auth, which returns an application level token for your client app
+* CLI Auth, where authentication is on a user level using username/password credentials
+
+
+
 
 Web Application Flow
 
@@ -140,25 +143,7 @@ http://your-application.com/callback?error=application_suspended
   &state=xyz
 Please contact support to solve issues with suspended applications.
 
-Redirect URI mismatch
-
-If you provide a redirect_uri that doesn’t match what you’ve registered with your application, GitHub will redirect to the registered callback URL with the following parameters summarizing the error:
-
-http://your-application.com/callback?error=redirect_uri_mismatch
-  &error_description=The+redirect_uri+MUST+match+the+registered+callback+URL+for+this+application.
-  &error_uri=https://developer.github.com/v3/oauth/%23redirect-uri-mismatch
-  &state=xyz
-To correct this error, either provide a redirect_uri that matches what you registered or leave out this parameter to use the default one registered with your application.
-
-Access denied
-
-If the user rejects access to your application, GItHub will redirect to the registered callback URL with the following parameters summarizing the error:
-
-http://your-application.com/callback?error=access_denied
-  &error_description=The+user+has+denied+your+application+access.
-  &error_uri=https://developer.github.com/v3/oauth/%23access-denied
-  &state=xyz
-There’s nothing you can do here as users are free to choose not to use your application. More often than not, users will just close the window or press back in their browser, so it is likely that you’ll never see this error.
+Redirect URI mismatch...
 
 Common errors for the access token request
 
@@ -182,7 +167,7 @@ If you provide a redirect_uri that doesn’t match what you’ve registered with
 {
   "error": "redirect_uri_mismatch",
   "error_description": "The redirect_uri MUST match the registered callback URL for this application.",
-  "error_uri": "https://developer.github.com/v3/oauth/#redirect-uri-mismatch(2)"
+  "error_uri": "https://onscri.be/docs#api:-authentication"
 }
 To correct this error, either provide a redirect_uri that matches what you registered or leave out this parameter to use the default one registered with your application.
 
