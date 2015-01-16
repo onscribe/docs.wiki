@@ -1,5 +1,9 @@
 More info on how to authenticate before you make API requests, [at the authentication page](./Auth).
 
+Note that there is application
+* On the CLI, where authentication is on a user level
+* On the CLI, where authentication is on a user level
+
 ## Version
 
 Current version of the API is ```1.0```
@@ -9,39 +13,113 @@ Prefix for all endpoints:
 https://onscri.be/api/v1
 ```
 
-
 ## Endpoints
 
-These are the main endpoints available: 
+These are all the endpoints available, sorted below based on their leading path: 
 
-### Products
+### Product
 
-All endpoints are under the ```product``` namespace. 
+All endpoints are under the ```/product``` namespace. 
 
-#### Model
-In regular OAuth2, the product is the connected entity - you get its details by simply calling: 
+#### Models
+
+With application-level OAuth2, the ```product``` is the connected entity - you get its details by simply calling: 
 ```
 /product
 ```
-On the CLI, where authentication is on a user level, To get the details of any (personal) product, append its id 
+To get the details of any (other) product, append its _common_ id:
 ```
 /product/:id
 ```
+
 #### Collections
 To list the subscribers of a product
 ```
-/product/:id/subs
+/product/:id/subscriptions
 ```
 Where ```id`` is the _common_ id of the product. 
 
-### Users
+
+### Products
+
+A collection endpoint for listing all available products.
+```
+/products
+```
+The scope of the ```products``` is defined differently based on the type of token used: 
+* With a CLI token it is the full list of products of the user that matches the username/password in the ```.onscribe``` config
+* With a user-auth token it is the products of the logged in user
+
+This endpoint is not supported for an application-level token.
+
+### Provider
+
+A very limited dataset is released to describe providers, when you already know if _common_ id. This is mostly used to find out the provider type.
+
+```
+/provider/:id
+```
+
+### Providers
+
+A collection endpoint for listing all available providers.
+```
+/providers
+```
+The scope of the ```providers``` is defined differently based on the type of token used: 
+* With an application-level token it is the providers supported by the product
+* With a CLI token it is the full list of providers of the user that matches the username/password in the ```.onscribe``` config
+* With a user-auth token it is the providers of the logged in user
+
+
+### Subscription
+
+All endpoints are under the ```/subscription``` namespace. 
+
+Only the owner of the product or the user that has subscribed has access to this information.
+
+To get the details of a subscription:
+```
+/subscription/:id
+```
+/subscription/:id/users
+
+
+### Subscriptions
+
+A collection endpoint for listing all available subscriptions.
+```
+/subscriptions
+```
+The scope of the ```subscriptions``` is defined differently based on the type of token used: 
+* With an application-level token it is the subscriptions of the product
+* With a CLI token it is the full list of subscriptions of the user that matches the username/password in the ```.onscribe``` config
+* With a user-auth token it is the subscriptions of the logged in user
+
+
+### User
+All endpoints are under the ```/user``` namespace. 
 
 #### Model
 
-All endpoints are under the ```user``` namespace. 
+To get the details of the currently logged in user simply use:
+````
+/user
+```
+The ```user``` is defined differently based on the type of token used. 
+* With an application-level token it is the owner of the product
+* With a CLI token it is the user that matches the username/password in the ```.onscribe``` config
+* With a user-auth token it is the logged in user
+
+To get the details of any (other) user, simply append its _common_ id:
 ```
 /user/:id
 ```
+
+
+
+/user/:id
+
 where ```id``` is the id of the user
 
 #### Collections
@@ -55,16 +133,20 @@ To request a user's products:
 ```
 To request a user's subscriptions:
 ```
-/user/:id/subs
+/user/:id/subscriptions
 ```
+/user/:id/products
 
-### Subscriptions
 
-All endpoints are under the ```sub``` namespace. 
 
-Only the owner of the product or the user that has subscribed has access to this information.
 
-To get the details of a subscription:
+
+
+## Disabled endpoints
+
+The following endpoints are intentionally not implemented, as their application doesn't justify the security risk. 
 ```
-/sub/:id
+/user/:id/providers
+/users
+/providers
 ```
