@@ -1,9 +1,5 @@
 More info on how to authenticate before you make API requests, [at the authentication page](./Auth).
 
-Note that there is application
-* On the CLI, where authentication is on a user level
-* On the CLI, where authentication is on a user level
-
 ## Version
 
 Current version of the API is ```1.0```
