@@ -33,12 +33,16 @@ To get the details of any (other) product, append its _common_ id:
 ```
 
 #### Collections
+As an extension of the ```product``` namespace you can request product related collections. 
+
 To list the subscribers of a product
 ```
 /product/:id/subscriptions
 ```
-Where ```id`` is the _common_ id of the product. 
-
+To list the providers of a product
+```
+/product/:id/providers
+```
 
 ### Products
 
@@ -54,8 +58,7 @@ This endpoint is not supported for an application-level token.
 
 ### Provider
 
-A very limited dataset is released to describe providers, when you already know if _common_ id. This is mostly used to find out the provider type.
-
+A very limited dataset is released to describe providers, when you already know its _common_ id. This is mostly used to find out the provider type.
 ```
 /provider/:id
 ```
@@ -76,13 +79,13 @@ The scope of the ```providers``` is defined differently based on the type of tok
 
 All endpoints are under the ```/subscription``` namespace. 
 
-Only the owner of the product or the user that has subscribed has access to this information.
+#### Model
 
-To get the details of a subscription:
+To get the details of a single subscription simply append its _common_ id:
 ```
 /subscription/:id
 ```
-/subscription/:id/users
+Note that only the owner of the product or the user that has subscribed has access to this information.
 
 
 ### Subscriptions
@@ -116,18 +119,10 @@ To get the details of any (other) user, simply append its _common_ id:
 /user/:id
 ```
 
-
-
-/user/:id
-
-where ```id``` is the id of the user
-
 #### Collections
-
 As an extension of the user namespace you can request user related collections. 
 
 To request a user's products:
-
 ```
 /user/:id/products
 ```
@@ -135,11 +130,7 @@ To request a user's subscriptions:
 ```
 /user/:id/subscriptions
 ```
-/user/:id/products
-
-
-
-
+Where ```id`` is the _common_ id of the user. 
 
 
 ## Disabled endpoints
