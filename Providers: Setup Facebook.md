@@ -1,3 +1,0 @@
-### Providers: Setup Facebook
-
-#### Resources
