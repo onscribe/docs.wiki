@@ -36,7 +36,8 @@ If this option isn't enabled your users will still be able to subscribe but Onsc
 
 ### Credentials
 
-Back to the settings page:
+Back to the settings page to complete our integration:
+
 ![settings](http://cdn.onscri.be/media/docs/facebook-stage3.png)
 
 At the top you'll find the credentials Onscribe needs to connect with your Facebook app
@@ -47,7 +48,7 @@ Simply copy the two  fields (key/secret) in their corresponding fields when crea
 
 ![New provider form at Onscribe ](http://cdn.onscri.be/media/docs/facebook-stage3-b.png)
 
-You are now set to use this Facebook provider in any number of products :)
+As usual, this is a one-time setup. You are now set to use this Facebook provider in any number of products :)
 
 
 ### Notes
