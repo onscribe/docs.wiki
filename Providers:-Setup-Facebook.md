@@ -23,7 +23,7 @@ Note that if you're already using your Facebook canvas and don't want to update 
 
 ### Payments
 
-Switch to the payments section as seen here: 
+Switch to the payments section, as seen here: 
 
 ![payments](http://cdn.onscri.be/media/docs/facebook-stage2.png)
 
