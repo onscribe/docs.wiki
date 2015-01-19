@@ -48,7 +48,7 @@ Simply copy the two  fields (key/secret) and paste them in the corresponding fie
 
 ![New provider form at Onscribe ](http://cdn.onscri.be/media/docs/facebook-stage3-b.png)
 
-As usual, this is a one-time setup. You are now set to use this Facebook provider in any number of products :)
+As usual, this is a one-time setup. You are now able to use this Facebook provider in any number of products :)
 
 
 ### Notes
