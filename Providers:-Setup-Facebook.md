@@ -1,9 +1,6 @@
 ### Providers: Setup Facebook
 
 
-If you want to stop using Onscribe in the future you can freely reset the secret to avoid any possible security breach. 
-
-
 Assign Facebook Canvas
 
 If you already use your canvas simply make a new app, just to handle the subscriptions. 
@@ -16,4 +13,7 @@ If you already use your canvas simply make a new app, just to handle the subscri
 ![payments](http://cdn.onscri.be/media/docs/facebook-stage2.png)
 ![subscription callback](http://cdn.onscri.be/media/docs/facebook-stage2-a.png)
 
-#### Resources
+
+If you want to stop using Onscribe in the future you can freely reset the secret to avoid any possible security breach. 
+
+
