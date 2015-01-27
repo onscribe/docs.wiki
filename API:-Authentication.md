@@ -1,4 +1,4 @@
-Onscribe uses OAuth2 for authentication. OAuth2 is a protocol that lets external apps request authorization to private details in an Onscribe product without getting their password. This is preferred over Basic Authentication because tokens can be limited to specific types of data, and can be revoked by users at any time.
+Onscribe uses OAuth2 for authentication. OAuth2 is a protocol that lets external apps request authorization to private details of the service without getting their password. This is preferred over Basic Authentication because tokens can be limited to specific types of data, and can be revoked by users at any time.
 
 All developers need to create a product before getting started. A registered product is assigned a unique Client ID and Client Secret for OAuth authentication. The Client Secret should not be shared.
 
@@ -21,7 +21,7 @@ GET https://onscri.be/oauth/authorize
 Name	Type	Description
 client_id	string	Required. The client ID you received from Onscribe when you registered.
 redirect_uri	string	The URL in your app where users will be sent after authorization. See details below about redirect urls.
-scope	string	A comma separated list of scopes. If not provided, scope defaults to an empty list of scopes for users that don’t have a valid token for the app. For users who do already have a valid token for the app, the user won’t be shown the OAuth authorization page with the list of scopes. Instead, this step of the flow will automatically complete with the same scopes that were used last time the user completed the flow.
+scope	string	A comma separated list of scopes. If not provided, scope defaults to an empty list of scopes for users that don’t have a valid token for the app. For users who do already have a valid token for the app, the user won't be shown the OAuth authorization page with the list of scopes. Instead, this step of the flow will automatically complete with the same scopes that were used last time the user completed the flow.
 state	string	An unguessable random string. It is used to protect against cross-site request forgery attacks.
 
 #### 2. Onscribe redirects back to your site
@@ -59,30 +59,26 @@ The access token allows you to make requests to the API on a behalf of a user.
 GET https://onscri.be/api/...?access_token=...
 ```
 You can pass the token in the query params like shown above, but a cleaner approach is to include it in the Authorization header
-
-Authorization: token OAUTH-TOKEN
+```
+Authorization: Bearer <token>
+```
 For example, in curl you can set the Authorization header like this:
-
-curl -H "Authorization: token OAUTH-TOKEN" https://onscri.be/api/...
-Non-Web Application Flow
+```
+curl -H "Authorization: Bearer <token>" https://onscri.be/api/...
+```
+### Non-Web Application Flow
 
 Use Basic Authentication to create an OAuth2 token using the interface below. With this technique, a username and password need not be stored permanently, and the user can revoke access at any time. (Make sure to understand how to work with two-factor authentication if you or your users have two-factor authentication enabled.)
 
 ### Redirect URLs
 
-The redirect_uri parameter is optional. If left out, Onscribe will redirect users to the callback URL configured in the OAuth Application settings. If provided, the redirect URL’s host and port must exactly match the callback URL. The redirect URL’s path must reference a subdirectory of the callback URL.
+The redirect_uri parameter is optional. If left out, Onscribe will redirect users to the callback URL configured in the OAuth Application settings. If provided, the redirect URL's host and port must exactly match the callback URL. The redirect URL's path must reference a subdirectory of the callback URL.
 
 #### Scopes
 
 Scopes let you specify exactly what type of access you need. Scopes limit access for OAuth tokens. They do not grant any additional permission beyond that which the user already has.
 
 For the web flow, requested scopes will be displayed to the user on the authorize form.
-
-Check headers to see what OAuth scopes you have, and what the API action accepts.
-```
-$ curl -H "Authorization: token OAUTH-TOKEN" https://onscri.be/api/user -I
-HTTP/1.1 200 OK
-```
 
 NOTE: Your application can request the scopes in the initial redirection. You can specify multiple scopes by separating them with a comma:
 ```
@@ -91,66 +87,56 @@ https://onscri.be/oauth/authorize?
   scope=user,public_repo
 ```
 
+Note#2: Currently scope has no effect for the service but as we upgrade the API it may in the future, in which case we will detail the different scopes here...
+
+
 ### Common errors for the authorization request
 
 There are a few things that can go wrong in the process of obtaining an OAuth token for a user. In the initial authorization request phase, these are some errors you might see:
 
-#### Application Suspended
+#### Invalid request
 
-If the OAuth application you set up has been suspended (due to reported abuse, spam, or a mis-use of the API), Onscribe will redirect to the registered callback URL with the following parameters summarizing the error:
+If the OAuth product you set up has been suspended (due to reported abuse, spam, or a mis-use of the API), Onscribe will redirect to the registered callback URL with the following parameters summarizing the error:
 ```
-http://your-application.com/callback?error=application_suspended
-  &error_description=Your+application+has+been+suspended.
-  &error_uri=https://onscri.be/docs#api:-authentication
-  &state=xyz
+{
+	error: "invalid_request",
+	message : "Authentication failed: The request is missing a required parameter, includes an unsupported parameter or parameter value, or is otherwise malformed."
+}
 ```
-Please contact support to solve issues with suspended applications.
+Please [contact support](http://onscri.be/support) to solve issues with suspended applications.
 
-### Redirect URI mismatch...
+### Missing parameter
 
-Common errors for the access token request
-
-In the second phase of exchanging a code for an access token, there are an additional set of errors that can occur. The format of these responses is determined by the accept header you pass. The following examples only show JSON responses.
-
+A common occurrence is that the request may not contain all the necessary information to proceed. In such case the request will end abruptly with the following output:
+```
+{
+	code: 400,
+	error: "missing_parameter",
+	message : "Missing required parameter: <Array if missing parameters>" 
+}
+```
+ 
 ### Incorrect client credentials
 
 If the client_id and or client_secret you pass are incorrect you will receive this error response.
 ```
 {
-  "error": "incorrect_client_credentials",
-  "error_description": "The client_id and/or client_secret passed are incorrect.",
-  "error_uri": "https://onscri.be/docs#api:-authentication"
+	code: 401,
+	error: "invalid_client",
+	message : "Authentication failed: The client identifier provided is invalid."
 }
 ```
 To solve this error, go back and make sure you have the correct credentials for your oauth application. Double check the client_id and client_secret to make sure they are correct and being passed correctly to Onscribe.
 
-#### Redirect URI mismatch(2)
-
-If you provide a redirect_uri that doesn’t match what you’ve registered with your application, you will receive this error message:
-```
-{
-  "error": "redirect_uri_mismatch",
-  "error_description": "The redirect_uri MUST match the registered callback URL for this application.",
-  "error_uri": "https://onscri.be/docs#api:-authentication"
-}
-```
-To correct this error, either provide a redirect_uri that matches what you registered or leave out this parameter to use the default one registered with your application.
 
 #### Bad verification code
+
+If the verification code you pass is incorrect, expired, or doesn't match what you received in the first request for authorization you will receive this error.
 ```
 {
-  "add_scopes": [
-    "repo"
-  ],
-  "note": "admin script"
-}
-```
-If the verification code you pass is incorrect, expired, or doesn’t match what you received in the first request for authorization you will receive this error.
-```
-{
-  "error": "bad_verification_code",
-  "error_description": "The code passed is incorrect or expired.",
-  "error_uri": "https://onscri.be/docs#api:-authentication"
+	code: 401,
+	error: "invalid_code",
+	message : "Authentication failed: The verification code provided is invalid."
 }
 ```
 To solve this error, start the OAuth process over from the beginning and get a new code.
