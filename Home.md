@@ -2,7 +2,7 @@
 
 We have assembled a list of helpful resources to guide you through the service. If at any time anything is unclear don't hesitate to [contact us using the support page](http://onscri.be/support) and we'll respond to you as soon as possible. 
 
-## Contents
+### Contents
 
 * [Introduction](./introduction)
 * [Getting Started](./getting-started)
