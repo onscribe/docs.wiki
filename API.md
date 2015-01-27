@@ -4,5 +4,5 @@
 
 * [Setup](./api:-setup)
 * [Authentication](./api:-authentication)
-* [Endpoints](./api-endpoints)
+* [Endpoints](./api:-endpoints)
 * [Command Line](./api:-command-line)
