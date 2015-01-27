@@ -1,11 +1,11 @@
 ![Onscribe](http://cdn.onscri.be/media/docs/home-hero.jpg)
 
+We have assembled a list of helpful resources to guide you through the service. If at any time anything is unclear don't hesitate to [contact us using the support page](http://onscri.be/support) and we'll respond to you as soon as possible. 
 
-### Online subscriptions made simple
+## Contents
 
-## Table of Contents
-
-* [Getting Started](./introduction)
+* [Introduction](./introduction)
+* [Getting Started](./getting-started)
 * [Adding Providers](./providers)
 * [Creating Products](./products)
 * [FAQs](./FAQs)
