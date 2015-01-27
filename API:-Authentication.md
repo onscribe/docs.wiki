@@ -46,10 +46,9 @@ By default, the response will take the following form:
 ```
 access_token=e72e16c7e42f292c6912e7710c838347ae178b4a&token_type=bearer
 ```
-You can also receive the content in different formats depending on the Accept header:
+You can also receive the content as a JSON output depending on the ```grant_type``` and/or the existence of a ```redirect_uri```
 ```
-Accept: application/json
-{"access_token":"e72e16c7e42f292c6912e7710c838347ae178b4a", "scope":"repo,gist", "token_type":"bearer"}
+{"access_token":"e72e16c7e42f292c6912e7710c838347ae178b4a", "token_type":"bearer"}
 ```
 
 #### 3. Use the access token to access the API
