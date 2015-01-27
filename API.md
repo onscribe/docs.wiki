@@ -1,4 +1,4 @@
-Note: The current API (v1) is currently available only in ```READ``` mode, with a limited set of data attributes returned. 
+Note: The API is currently available only in ```READ``` mode. 
 
 This section assumes you have completed an authenticated request and hold a valid token to make data requests. For more info on how to authenticate before you make API requests, [visit the authentication page](./API:-Authentication).
 
