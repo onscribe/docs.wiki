@@ -1,6 +1,8 @@
+### Endpoints
+
 This section assumes you have completed an authenticated request and hold a valid token to make data requests. For more info on how to authenticate before you make API requests, [visit the authentication page](./API:-Authentication).
 
-## Version
+### Version
 
 Current version of the API is ```1.0```
 
@@ -9,7 +11,7 @@ Prefix for all endpoints:
 https://onscri.be/api/v1
 ```
 
-## Endpoints
+### Paths
 
 These are all the endpoints available, sorted below based on their leading path: 
 
@@ -129,7 +131,7 @@ To request a user's subscriptions:
 Where ```id`` is the _common_ id of the user. 
 
 
-## Disabled endpoints
+### Disabled endpoints
 
 The following endpoints are intentionally not implemented, as their application doesn't justify the security risk. 
 ```
