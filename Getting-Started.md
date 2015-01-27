@@ -4,7 +4,7 @@ Once you create an verify your account using your email, you are instantly ready
 
 In brief, this is the checklist you need to keep in mind: 
 
-1. Add one or more providers, the payment gateways that actually process the payments
+1. Add one or more providers, from the supported the payment gateways
 1. Create products and enable providers 
 1. Copy the embed code anywhere on your sites to generate the subscription buttons
 
