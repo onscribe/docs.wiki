@@ -10,10 +10,10 @@ You can install it with npm using:
 ```
 npm install onscribe
 ```
-More information on the available options & methods at source code repo: https://github.com/onscribe/node
+More information on the available options & methods [at the source code repo](https://github.com/onscribe/node]
 
 ## PHP
 
 The PHP library creates a class called ```Onscribe``` which allows simple CRUD requests using query syntax 
 
-The source code repo is here: https://github.com/onscribe/php
+[The source code repo is here](https://github.com/onscribe/php)
