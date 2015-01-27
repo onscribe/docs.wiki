@@ -1,15 +1,15 @@
-## Command Line
+### Command Line
 
 The command-line interface (CLI) is a bash executable that works on Unix-like computers (Linux, Mac OS X). 
 
-### Install
+#### Install
 
 You install it using the node.js package manager (npm):
 ```
 npm install -g onscribe-cli
 ```
 
-### Usage
+#### Usage
 
 After installation the executable ```onscribe``` should be exposed in your Terminal. You can verify by requesting its version:
 ```
