@@ -1,4 +1,4 @@
-## Authentication
+### Authentication
 
 Onscribe uses OAuth2 for authentication. OAuth2 is a protocol that lets external apps request authorization to private details of the service without getting their password. This is preferred over Basic Authentication because tokens can be limited to specific types of data, and can be revoked by users at any time.
 
@@ -9,11 +9,11 @@ Note that there are three different levels of authentication you can use:
 * Application Auth, which returns an application level token for your client app
 * CLI Auth, where authentication is on a user level using username/password credentials
 
-### Web Application Flow
+#### Web Application Flow
 
 This is a description of the OAuth2 flow from 3rd party web sites.
 
-### 1. Redirect users to request Onscribe access
+#### 1. Redirect users to request Onscribe access
 ```
 GET https://onscri.be/oauth/authorize
 ```
@@ -67,11 +67,11 @@ For example, in curl you can set the Authorization header like this:
 ```
 curl -H "Authorization: Bearer <token>" https://onscri.be/api/...
 ```
-### Non-Web Application Flow
+#### Non-Web Application Flow
 
 Use Basic Authentication to create an OAuth2 token using the interface below. With this technique, a username and password need not be stored permanently, and the user can revoke access at any time. (Make sure to understand how to work with two-factor authentication if you or your users have two-factor authentication enabled.)
 
-### Redirect URLs
+#### Redirect URLs
 
 The redirect_uri parameter is optional. If left out, Onscribe will redirect users to the callback URL configured in the OAuth Application settings. If provided, the redirect URL's host and port must exactly match the callback URL. The redirect URL's path must reference a subdirectory of the callback URL.
 
@@ -91,7 +91,7 @@ https://onscri.be/oauth/authorize?
 Note#2: Currently scope has no effect for the service but as we upgrade the API it may in the future, in which case we will detail the different scopes here...
 
 
-### Common errors for the authorization request
+#### Common errors for the authorization request
 
 There are a few things that can go wrong in the process of obtaining an OAuth token for a user. In the initial authorization request phase, these are some errors you might see:
 
@@ -106,7 +106,7 @@ If the OAuth product you set up has been suspended (due to reported abuse, spam,
 ```
 Please [contact support](http://onscri.be/support) to solve issues with suspended applications.
 
-### Missing parameter
+#### Missing parameter
 
 A common occurrence is that the request may not contain all the necessary information to proceed. In such case the request will end abruptly with the following output:
 ```
@@ -117,7 +117,7 @@ A common occurrence is that the request may not contain all the necessary inform
 }
 ```
  
-### Incorrect client credentials
+#### Incorrect client credentials
 
 If the client_id and or client_secret you pass are incorrect you will receive this error response.
 ```
