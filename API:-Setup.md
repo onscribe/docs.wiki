@@ -10,7 +10,7 @@ You can install it with npm using:
 ```
 npm install onscribe
 ```
-More information on the available options & methods [at the source code repo](https://github.com/onscribe/node]
+More information on the available options & methods [at the source code repo](https://github.com/onscribe/node)
 
 ## PHP
 
