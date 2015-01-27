@@ -95,57 +95,64 @@ https://onscri.be/oauth/authorize?
 
 There are a few things that can go wrong in the process of obtaining an OAuth token for a user. In the initial authorization request phase, these are some errors you might see:
 
-Application Suspended
+#### Application Suspended
 
 If the OAuth application you set up has been suspended (due to reported abuse, spam, or a mis-use of the API), Onscribe will redirect to the registered callback URL with the following parameters summarizing the error:
-
+```
 http://your-application.com/callback?error=application_suspended
   &error_description=Your+application+has+been+suspended.
   &error_uri=https://onscri.be/docs#api:-authentication
   &state=xyz
+```
 Please contact support to solve issues with suspended applications.
 
-Redirect URI mismatch...
+### Redirect URI mismatch...
 
 Common errors for the access token request
 
 In the second phase of exchanging a code for an access token, there are an additional set of errors that can occur. The format of these responses is determined by the accept header you pass. The following examples only show JSON responses.
 
-Incorrect client credentials
+### Incorrect client credentials
 
 If the client_id and or client_secret you pass are incorrect you will receive this error response.
-
+```
 {
   "error": "incorrect_client_credentials",
   "error_description": "The client_id and/or client_secret passed are incorrect.",
   "error_uri": "https://onscri.be/docs#api:-authentication"
 }
+```
 To solve this error, go back and make sure you have the correct credentials for your oauth application. Double check the client_id and client_secret to make sure they are correct and being passed correctly to Onscribe.
 
-Redirect URI mismatch(2)
+#### Redirect URI mismatch(2)
 
 If you provide a redirect_uri that doesn’t match what you’ve registered with your application, you will receive this error message:
-
+```
 {
   "error": "redirect_uri_mismatch",
   "error_description": "The redirect_uri MUST match the registered callback URL for this application.",
   "error_uri": "https://onscri.be/docs#api:-authentication"
 }
+```
 To correct this error, either provide a redirect_uri that matches what you registered or leave out this parameter to use the default one registered with your application.
 
-Bad verification code
-
+#### Bad verification code
+```
 {
   "add_scopes": [
     "repo"
   ],
   "note": "admin script"
 }
+```
 If the verification code you pass is incorrect, expired, or doesn’t match what you received in the first request for authorization you will receive this error.
-
+```
 {
   "error": "bad_verification_code",
   "error_description": "The code passed is incorrect or expired.",
   "error_uri": "https://onscri.be/docs#api:-authentication"
 }
+```
 To solve this error, start the OAuth process over from the beginning and get a new code.
+
+More information on the errors and in the inner workings of the OAuth2 implementation in general is available at [connect OAuth2](https://github.com/makesites/connect-oauth2) which is the underlying open source library providing this functionality. 
