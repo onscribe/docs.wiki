@@ -12,4 +12,4 @@ We have assembled a list of helpful resources to guide you through the service. 
 * [Button styles](./button-styles)
 * [FAQs](./FAQs)
 
-Looking for the developer's manual? [Click here](./developers)
+Looking for the developer's manual? [Click here](./api)
