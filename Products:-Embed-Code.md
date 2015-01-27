@@ -1,3 +1,5 @@
+### Embed Code
+
 In this simple guide we will dissect the embed code and try to see different ways it can be applied to your webpage. 
 
 The first, most straightforward way is to simply copy the code provided in the product page. Here is some sample code:
