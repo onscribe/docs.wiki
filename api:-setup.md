@@ -1,5 +1,6 @@
-Depending on your application environment there have been libraries to facilitate the data exchange with the API endpoints]()
+Depending on your application environment there have been libraries to facilitate the data exchange with the API endpoints](./api:-endpoints)
 
+Although these libraries are optional and you are free
 ### Node
 
 The source code of the node.js lib is [located here]()
