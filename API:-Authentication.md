@@ -1,3 +1,5 @@
+## Authentication
+
 Onscribe uses OAuth2 for authentication. OAuth2 is a protocol that lets external apps request authorization to private details of the service without getting their password. This is preferred over Basic Authentication because tokens can be limited to specific types of data, and can be revoked by users at any time.
 
 All developers need to create a product before getting started. A registered product is assigned a unique Client ID and Client Secret for OAuth authentication. The Client Secret should not be shared.
