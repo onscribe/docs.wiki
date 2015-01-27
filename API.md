@@ -1,6 +1,6 @@
 **Note:** The Onscribe API is currently available only in ```READ``` mode. As it is constantly updated some of the features described below may differ or even have been substituted. 
 
-Technical info how to integrate onscribe
+### Contents
 
 * [Setup](./api:-setup)
 * [Authentication](./api:-authentication)
