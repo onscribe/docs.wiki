@@ -1,8 +1,10 @@
+### Setup
+
 All users are automatically enabled with API access. Each product contains API credentials, which is the most common way to grant access. 
 
 Although the API operates with basic REST rules and you are free to communicate with it in the programming language and environment of your choosing, we have compiled libraries for popular options, to facilitate the data exchange with the [endpoints](./api:-endpoints).
 
-### Node
+#### Node
 
 With the Node.js library you can initiate ```app-auth``` and ```user-auth``` using exposed methods: 
 
@@ -12,7 +14,7 @@ npm install onscribe
 ```
 More information on the available options & methods [at the source code repo](https://github.com/onscribe/node)
 
-## PHP
+#### PHP
 
 The PHP library creates a class called ```Onscribe``` which allows simple CRUD requests using query syntax 
 
