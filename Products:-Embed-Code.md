@@ -16,5 +16,6 @@ Given that the JavaScript library can be loaded asynchronously, it can be decoup
 
 This means **you only have to load the JavaScript once** regardless of how many times it is being used or how the markup is rendered. Only thing to consider is that the markup of the container(s) needs to be available when the library starts executing. 
 
-If you're using module loaders like Require.js, you are fine to add it in your app's ```deps``` and run it after you r app is loaded. 
+If you're using module loaders like Require.js, you are fine to add it in your app's ```deps``` and run it after your app is loaded. 
 
+[Read on about the available plugins](./plugins), for more ways to integrate Onscribe in your website. 
