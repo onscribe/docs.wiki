@@ -13,4 +13,4 @@ We have assembled a list of helpful resources to guide you through the service. 
 * [Plugins](./plugins)
 * [FAQs](./FAQs)
 
-Are you a developer looking for the API manual? [Click here](./api)
+Are you a developer looking for the API manual? [Click here](./API)
