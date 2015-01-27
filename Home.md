@@ -10,6 +10,7 @@ We have assembled a list of helpful resources to guide you through the service. 
 * [Creating Products](./products)
 * [Using the Embed code](./products:-embed-code)
 * [Button styles](./button-styles)
+* [Plugins](./plugins)
 * [FAQs](./FAQs)
 
 Looking for the developer's manual? [Click here](./api)
