@@ -8,6 +8,8 @@ We have assembled a list of helpful resources to guide you through the service. 
 * [Getting Started](./getting-started)
 * [Adding Providers](./providers)
 * [Creating Products](./products)
+* [Using the Embed code](./embed-code)
+* [Button styles](./button-styles)
 * [FAQs](./FAQs)
 
 Looking for the developer's manual? [Click here](./developers)
