@@ -10,4 +10,4 @@ We've created a plugin specifically for Wordpress owners, that simplifies the cr
 
 Install the plugin by searching for "Onscribe" in the Plugins section of your Wordpress installation, or by visiting the official product page: https://wordpress.org/plugins/onscribe/
 
-You are free to enhance the plugin and send in your code suggestions. [Visit the source code for the plugin on Github](https://github.com/onscribe/wordpress)
+You are free to enhance the plugin and send in your code suggestions. [Visit the source code on Github](https://github.com/onscribe/wordpress)
