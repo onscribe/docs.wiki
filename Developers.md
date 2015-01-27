@@ -1,8 +1,8 @@
-**Note:** The Onscribe API is __NOT__ officially released yet. All features described below are unstable and under development. Use at your own risk!
+**Note:** The Onscribe API is currently available only in ```READ``` mode. As it is constantly updated some of the features described below may differ or even have been substituted. 
 
 Technical info how to integrate onscribe
 
-* [Setup](./setup)
+* [Setup](./api:-setup)
 * [Authentication](./api:-authentication)
-* [API](./api)
-* [Command Line](./developers:-command-line)
+* [Endpoints](./api-endpoints)
+* [Command Line](./api:-command-line)
