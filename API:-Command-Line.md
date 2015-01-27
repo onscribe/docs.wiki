@@ -23,7 +23,7 @@ $onscribe setup
 ```
 and it will prompt you for your email and token.
 
-After that you are free to use the API using any of the available options. Look into the help file for a complete list:
+After that you are free to use the API using any of the available options. Look into the help output for a complete list:
 ```
 $ onscribe -h
 ```
