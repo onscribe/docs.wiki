@@ -8,7 +8,7 @@ When you're ready, read the [Setup Guide](./providers:-setup-paypal)
 
 ## Facebook
 
-To use Facebook credits you'll need a registered **Application** in the [Developer Center](http://developers.facebook.com/apps). 
+To use Facebook Payments you'll need a registered **Application** in the [Developer Center](http://developers.facebook.com/apps). 
 
 Continue reading the [Setup Guide](./providers:-setup-facebook)
 
