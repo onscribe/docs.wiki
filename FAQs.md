@@ -15,4 +15,4 @@ No. We don't take any commissions from your transactions. Of course you'll be ch
 
 ### Why would people subscribe to my stuff?
 There are many people who want quality content online without being bombarded with ads. Furthermore, it's a proven model that people are happy to endorse and support people who provide cool content and experiences online. Sometimes all it takes to get support from people is simply to ask. At Onscribe, we believe in this concept.
-Not convinced? Checkout this awesome TED talk by Amanda Palmer on "the art of asking" http://www.ted.com/talks/amanda_palmer_the_art_of_asking
+Not convinced? [Checkout this awesome TED talk by Amanda Palmer on "the art of asking"](http://www.ted.com/talks/amanda_palmer_the_art_of_asking)
