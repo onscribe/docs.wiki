@@ -1,6 +1,8 @@
+### Plugins
+
 Third-party platforms have integrated Onscribe by creating automated plugins, taking the subscription management a step further and automating how the subscription buttons are generated. 
 
-## Wordpress
+#### Wordpress
 
 We've created a plugin specifically for Wordpress owners, that simplifies the creation and display of subscription buttons. 
 
