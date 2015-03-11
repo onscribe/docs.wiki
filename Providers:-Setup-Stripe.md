@@ -1,21 +1,10 @@
-### Providers: Setup Facebook
+### Providers: Setup Stripe
 
-
-
-
-…
-
-
-…
-
-
-To use Stripe you'll need to register for an account with the service. 
-
-Also note that your subscribers need an active account with Stripe before they can complete a subscription with this provider.
+To use [Stripe](http://stripe.com) you'll need to register for an account with the service. Also note that your subscribers need an active account with Stripe before they can complete a subscription with this provider.
 
 ### API keys
 
-Once you login to Stripe Dashboard, visit the API keys page:
+Once you login to [Stripe Dashboard](https://dashboard.stripe.com/dashboard), visit the API keys page:
 
 ```
 https://dashboard.stripe.com/account/apikeys
@@ -27,11 +16,11 @@ Here you'll find the credentials Onscribe needs to connect with the Stripe API. 
 
 ![production keys](http://cdn.onscri.be/media/docs/stripe-setup-1a.png)
 
-If you want to stop using Onscribe in the future you can freely reset the secret and eliminate any possible security breach. 
+If you want to stop using Onscribe in the future you can freely reset the key / secret from this page and eliminate any possible security breach. 
 
 ### Application
 
-Switch to the application settings, as seen here: 
+After noting down the key / secret, switch to the application settings, as seen here: 
 
 ```
 https://dashboard.stripe.com/account/applications/settings
@@ -40,22 +29,27 @@ https://dashboard.stripe.com/account/applications/settings
 ![Application settings](http://cdn.onscri.be/media/docs/stripe-setup-2.png)
 
 
-First, you'll need to add ```onscri.be``` as an accepted app domain:
-
-Then you'll need to add (or update) the canvas app, and set the url to Onscribe, and enter ```https://onscri.be/``` as the URL value:
+First, you'll need to set the website url to Onscribe, by entering ```https://onscri.be/``` as the URL value:
 
 ![Website URL](http://cdn.onscri.be/media/docs/stripe-setup-2a.png)
 
-Final step, back to the settings page to pick up the credentials and complete the integration:
+Scrolling down you'll find the production ```client_id``` which completes the three fields Onscribe needs to setup the provider. As usual, the development client id will not generate any transactions...
+
+Final step, set the auth callback back to Onscribe:
 
 ![Client ID & callback](http://cdn.onscri.be/media/docs/stripe-setup-2b.png)
 
-If the callback isn't setup your users will still be able to subscribe but Onscribe will not be notified if they modify their subscription outside of Onscribe (for example from the Facebook account settings). 
+If the callback isn't setup your users will not be able to subscribe. This is the url you need to use: 
 
 ```
 https://onscri.be/order/complete/stripe
 ```
-Stripe uses the concept of a _plan_ for subscriptions. Plans are automatically created for you by Onscribe, using your product info.
 
 As usual, this is a one-time setup. You are now able to use this Stripe provider in any number of products :)
+
+
+### Notes
+
+* Stripe uses the concept of a _plan_ for subscriptions. Plans are automatically created for you by Onscribe, using your product info.
+
 
