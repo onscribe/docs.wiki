@@ -18,7 +18,7 @@ Here you'll find the credentials Onscribe needs to connect with the Stripe API. 
 
 If you want to stop using Onscribe in the future you can freely reset the key / secret from this page and eliminate any possible security breach. 
 
-### Platform 
+### Application 
 
 After noting down the key / secret, switch to the application settings, at this URL: 
 
@@ -26,14 +26,15 @@ After noting down the key / secret, switch to the application settings, at this 
 https://dashboard.stripe.com/account/applications/settings
 ```
 
-The first time you visit these settings you may have to click a link in the corner “Register your platform” which you bring up a screen like this: 
+The first time you visit these settings you may have to click a link in the corner _"Register your platform"_ which you bring up a screen like this: 
 
 ![Register platform](http://cdn.onscri.be/media/docs/stripe-setup-2.png)
 
+Here is the regular view of the platform settings: 
+
 ![Application settings](http://cdn.onscri.be/media/docs/stripe-setup-3.png)
 
-
-First, you'll need to set the website url to Onscribe, by entering ```https://onscri.be/``` as the URL value:
+First, you'll need to set the website url to Onscribe, by entering ```https://onscri.be/``` as the value:
 
 ![Website URL](http://cdn.onscri.be/media/docs/stripe-setup-3a.png)
 
