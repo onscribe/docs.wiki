@@ -18,26 +18,30 @@ Here you'll find the credentials Onscribe needs to connect with the Stripe API. 
 
 If you want to stop using Onscribe in the future you can freely reset the key / secret from this page and eliminate any possible security breach. 
 
-### Application
+### Platform 
 
-After noting down the key / secret, switch to the application settings, as seen here: 
+After noting down the key / secret, switch to the application settings, at this URL: 
 
 ```
 https://dashboard.stripe.com/account/applications/settings
 ```
 
-![Application settings](http://cdn.onscri.be/media/docs/stripe-setup-2.png)
+The first time you visit these settings you may have to click a link in the corner “Register your platform” which you bring up a screen like this: 
+
+![Register platform](http://cdn.onscri.be/media/docs/stripe-setup-2.png)
+
+![Application settings](http://cdn.onscri.be/media/docs/stripe-setup-3.png)
 
 
 First, you'll need to set the website url to Onscribe, by entering ```https://onscri.be/``` as the URL value:
 
-![Website URL](http://cdn.onscri.be/media/docs/stripe-setup-2a.png)
+![Website URL](http://cdn.onscri.be/media/docs/stripe-setup-3a.png)
 
 Scrolling down you'll find the production ```client_id``` which completes the three fields Onscribe needs to setup the provider. As usual, the development client id will not generate any transactions...
 
 Final step, set the auth callback back to Onscribe:
 
-![Client ID & callback](http://cdn.onscri.be/media/docs/stripe-setup-2b.png)
+![Client ID & callback](http://cdn.onscri.be/media/docs/stripe-setup-3b.png)
 
 If the callback isn't setup your users will not be able to subscribe. This is the url you need to use: 
 
