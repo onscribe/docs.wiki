@@ -26,7 +26,7 @@ After noting down the key / secret, switch to the application settings, at this 
 https://dashboard.stripe.com/account/applications/settings
 ```
 
-The first time you visit these settings you may have to click a link in the corner _"Register your platform"_ which you bring up a screen like this: 
+The first time you visit these settings you may have to click a link in the corner _"Register your platform"_ which will bring up a screen like this: 
 
 ![Register platform](http://cdn.onscri.be/media/docs/stripe-setup-2.png)
 
