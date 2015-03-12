@@ -14,6 +14,11 @@ To use Facebook Payments you'll need a registered **Application** in the [Develo
 
 Continue reading the [Setup Guide](./providers:-setup-facebook)
 
+#### Stripe
+
+[Stripe](http://stripe.com) is a developer-oriented payment gateway which charges a fee of 2.9% + $0.35 per successful transaction. To use it it requires active & verified accounts from you and your subscribers. 
+
+Continue reading the [Setup Guide](./providers:-setup-stripe)
 ---
 
 The following info is left as an archive as these providers are discontinued at the present time: 
