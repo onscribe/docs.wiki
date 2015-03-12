@@ -60,7 +60,7 @@ https://dashboard.stripe.com/account/webhooks
 
 Enter ```https://onscri.be/order/update/stripe``` as the URL value and make sure the hook is live and broadcasts all events:
 
-![Stripe webhook callback](http://cdn.onscri.be/media/docs/stripe-setup-4.png)
+![Stripe webhook callback](http://cdn.onscri.be/media/docs/stripe-setup-4a.png)
 
 If the webhook isn't setup your users will still be able to subscribe but Onscribe will not be notified if they modify their subscription outside of Onscribe (for example from the Stripe Dashboard). 
 
