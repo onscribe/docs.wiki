@@ -34,17 +34,17 @@ Here is the regular view of the platform settings:
 
 ![Application settings](http://cdn.onscri.be/media/docs/stripe-setup-3.png)
 
-First, you'll need to set the website url to Onscribe, by entering ```https://onscri.be/``` as the value:
+Firstly, you'll need to set the website url to Onscribe, by entering ```https://onscri.be/``` as the value:
 
 ![Website URL](http://cdn.onscri.be/media/docs/stripe-setup-3a.png)
 
-Scrolling down you'll find the production ```client_id``` which completes the three fields Onscribe needs to setup the provider. As usual, the development client id will not generate any transactions... 
+Scrolling down you'll find the production ```client_id```; note that down as it completes the three fields Onscribe needs to setup the provider. As usual, the development client id will not generate any transactions... 
 
-Note that down and right under it set the callback back to Onscribe:
+Right under the client id is a field for the auth callback:
 
 ![Client ID & callback](http://cdn.onscri.be/media/docs/stripe-setup-3b.png)
 
-If the callback isn't setup your users will not be able to subscribe. This is the url you need to use: 
+Set this back to Onscribe, otherwise your users will not be able to complete a subscription. This is the url you need to use: 
 
 ```
 https://onscri.be/order/complete/stripe
