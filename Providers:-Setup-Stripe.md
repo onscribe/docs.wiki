@@ -38,9 +38,9 @@ First, you'll need to set the website url to Onscribe, by entering ```https://on
 
 ![Website URL](http://cdn.onscri.be/media/docs/stripe-setup-3a.png)
 
-Scrolling down you'll find the production ```client_id``` which completes the three fields Onscribe needs to setup the provider. As usual, the development client id will not generate any transactions...
+Scrolling down you'll find the production ```client_id``` which completes the three fields Onscribe needs to setup the provider. As usual, the development client id will not generate any transactions... 
 
-Final step, set the auth callback back to Onscribe:
+Note that down and right under it set the callback back to Onscribe:
 
 ![Client ID & callback](http://cdn.onscri.be/media/docs/stripe-setup-3b.png)
 
@@ -49,6 +49,27 @@ If the callback isn't setup your users will not be able to subscribe. This is th
 ```
 https://onscri.be/order/complete/stripe
 ```
+
+Final step, switch to the Webhooks tab, and click the "Add URL" at the bottom of the popup: 
+
+```
+https://dashboard.stripe.com/account/webhooks
+```
+
+![Stripe webhooks](http://cdn.onscri.be/media/docs/stripe-setup-4.png)
+
+Enter ```https://onscri.be/order/update/stripe``` as the URL value and make sure the hook is live and broadcasts all events:
+
+![Stripe webhook callback](http://cdn.onscri.be/media/docs/stripe-setup-4.png)
+
+If the webhook isn't setup your users will still be able to subscribe but Onscribe will not be notified if they modify their subscription outside of Onscribe (for example from the Stripe Dashboard). 
+
+That's it! You are now ready to create your Stripe provider in Onscribe, using the credentials you noted down: 
+
+```
+http://onscri.be/provider/create
+```
+![Onscribe Stripe Provider](http://cdn.onscri.be/media/docs/stripe-setup-5.png)
 
 As usual, this is a one-time setup. You are now able to use this Stripe provider in any number of products :)
 
