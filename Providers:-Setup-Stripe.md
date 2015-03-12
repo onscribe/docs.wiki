@@ -38,7 +38,7 @@ Firstly, you'll need to set the website url to Onscribe, by entering ```https://
 
 ![Website URL](http://cdn.onscri.be/media/docs/stripe-setup-3a.png)
 
-Scrolling down you'll find the production ```client_id```; note that down as it completes the three fields Onscribe needs to setup the provider. As usual, the development client id will not generate any transactions... 
+Scrolling down you'll find the production ```client_id```; note that down as it completes the three fields Onscribe needs to setup the provider. As usual, the development ```client_id``` will not generate any transactions... 
 
 Right under the client id is a field for the auth callback:
 
