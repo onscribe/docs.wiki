@@ -18,7 +18,7 @@ Here you'll find the credentials Onscribe needs to connect with the Stripe API. 
 
 If you want to stop using Onscribe in the future you can freely reset the key / secret from this page and eliminate any possible security breach. 
 
-### Application 
+### Application
 
 After noting down the key / secret, switch to the application settings, at this URL: 
 
@@ -49,6 +49,8 @@ If the callback isn't setup your users will not be able to subscribe. This is th
 ```
 https://onscri.be/order/complete/stripe
 ```
+
+### Webhooks 
 
 Final step, switch to the Webhooks tab, and click the "Add URL" at the bottom of the popup: 
 
