@@ -10,9 +10,12 @@ Once you login to [Coinbase Accounts](https://www.coinbase.com/accounts), visit 
 https://www.coinbase.com/settings/api
 ```
 
-![API keys](http://cdn.onscri.be/media/docs/coinbase-setup-01.png)
+![Register API key](http://cdn.onscri.be/media/docs/coinbase-setup-01.png)
 
 Here you'll find the credentials Onscribe needs to connect with the Coinbase API. Focus on the production keys, the development keys cannot generate payments.
+
+![Permissions](http://cdn.onscri.be/media/docs/coinbase-setup-01a.png)
+
 
 ![production keys](http://cdn.onscri.be/media/docs/coinbase-setup-02.png)
 
