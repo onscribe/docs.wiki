@@ -10,17 +10,17 @@ Once you login to [Coinbase Accounts](https://www.coinbase.com/accounts), visit 
 https://www.coinbase.com/settings/api
 ```
 
-![API keys](http://cdn.onscri.be/media/docs/coinbase-setup-1.png)
+![API keys](http://cdn.onscri.be/media/docs/coinbase-setup-01.png)
 
 Here you'll find the credentials Onscribe needs to connect with the Coinbase API. Focus on the production keys, the development keys cannot generate payments.
 
-![production keys](http://cdn.onscri.be/media/docs/coinbase-setup-2.png)
+![production keys](http://cdn.onscri.be/media/docs/coinbase-setup-02.png)
 
 If you want to stop using Onscribe in the future you can freely reset the key / secret from this page and eliminate any possible security breach. 
 
 Here is the regular view of the platform settings: 
 
-![Application settings](http://cdn.onscri.be/media/docs/coinbase-setup-3.png)
+![Application settings](http://cdn.onscri.be/media/docs/coinbase-setup-03.png)
 
 Firstly, you'll need to set the website url to Onscribe, by entering ```https://onscri.be/``` as the value:
 
@@ -31,7 +31,7 @@ That's it! You are now ready to create your Coinbase provider in Onscribe, using
 ```
 http://onscri.be/provider/create
 ```
-![Onscribe Coinbase Provider](http://cdn.onscri.be/media/docs/coinbase-setup-4.png)
+![Onscribe Coinbase Provider](http://cdn.onscri.be/media/docs/coinbase-setup-04.png)
 
 As usual, this is a one-time setup. You are now able to use this Coinbase provider in any number of products :)
 
