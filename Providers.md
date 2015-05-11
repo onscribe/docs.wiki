@@ -20,7 +20,7 @@ Continue reading the [Setup Guide](./providers:-setup-facebook)
 
 Continue reading the [Setup Guide](./providers:-setup-stripe)
 
-#### Stripe
+#### Coinbase
 
 [Coinbase](http://coinbase.com) is a bitcoin wallet and exchange service headquartered in San Francisco, California. To use it it requires active & verified accounts from you and your subscribers. 
 
