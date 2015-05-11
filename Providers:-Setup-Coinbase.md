@@ -10,24 +10,23 @@ Once you login to [Coinbase Accounts](https://www.coinbase.com/accounts), visit 
 https://www.coinbase.com/settings/api
 ```
 
-![Register API key](http://cdn.onscri.be/media/docs/coinbase-setup-01.png)
+Click on the button "New API Key" to create your credentials. You'll be presented with the permissions popup:
 
-Here you'll find the credentials Onscribe needs to connect with the Coinbase API. Focus on the production keys, the development keys cannot generate payments.
+![Register API key](http://cdn.onscri.be/media/docs/coinbase-setup-01.png)
+ 
+Here you should enter all the necessary permissions required for Onscribe to connect with the Coinbase API. Tick the options as shown below:
 
 ![Permissions](http://cdn.onscri.be/media/docs/coinbase-setup-01a.png)
 
+After you keace your new key, click _Enable_ to activate it: 
 
-![production keys](http://cdn.onscri.be/media/docs/coinbase-setup-02.png)
+![Production keys](http://cdn.onscri.be/media/docs/coinbase-setup-02.png)
 
-If you want to stop using Onscribe in the future you can freely reset the key / secret from this page and eliminate any possible security breach. 
+**Note:** If you want to stop using Onscribe in the future you can freely disable the key / secret from this page and eliminate any possible security breach. 
 
-Here is the regular view of the platform settings: 
+Your credentials will appear on a new popup. Note them down so you can use them later...
 
-![Application settings](http://cdn.onscri.be/media/docs/coinbase-setup-03.png)
-
-Firstly, you'll need to set the website url to Onscribe, by entering ```https://onscri.be/``` as the value:
-
-Set this back to Onscribe, otherwise your users will not be able to complete a subscription. This is the url you need to use: 
+![API key/secret](http://cdn.onscri.be/media/docs/coinbase-setup-03.png)
 
 That's it! You are now ready to create your Coinbase provider in Onscribe, using the credentials you noted down: 
 
