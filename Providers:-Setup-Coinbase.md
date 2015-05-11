@@ -38,7 +38,7 @@ Among the credentials you'll need are the key/secret you just noted down, as wel
 
 ![Onscribe Coinbase Provider](http://cdn.onscri.be/media/docs/coinbase-setup-04.png)
 
-As usual, this is a one-time setup. You are now able to use this Coinbase provider in any number of products :)
+As usual, this is a one-time setup. You are now able to use this Coinbase provider in any number of products.
 
 
 ### Notes
