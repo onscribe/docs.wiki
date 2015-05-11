@@ -34,7 +34,7 @@ That's it! You are now ready to create your Coinbase provider in Onscribe, using
 http://onscri.be/provider/create
 ```
 
-Among the credentials you'll need are the key/secret you just noted down, as well as the _Account Name_ you created the keys for:
+Among the credentials you'll need are the key/secret you just noted down, as well as the _Account name_ you created the keys for:
 
 ![Onscribe Coinbase Provider](http://cdn.onscri.be/media/docs/coinbase-setup-04.png)
 
@@ -44,5 +44,5 @@ As usual, this is a one-time setup. You are now able to use this Coinbase provid
 ### Notes
 
 * Coinbase uses the concept of a _button_ for subscriptions. Buttons are automatically created for you by Onscribe, using your product info.
-* The _Account Name_ is optional but it you don't enter is explicitly the primary account will be assumed, which should validate from most merchants. 
+* The _Account name_ is optional but it you don't enter is explicitly the primary account will be assumed, which should validate from most merchants. 
 
