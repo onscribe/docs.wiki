@@ -2,7 +2,7 @@
 
 According to our [terms of service](http://kdi.co/terms) we will request the minimum information from you and your subscribers to be able to operate the service we have set out to provide. 
 
-Once you create an verify your account using your email, you are instantly ready to start taking subscriptions using the providers of your choosing.
+Once you create and verify your account using your email, you are instantly ready to start taking subscriptions using the providers of your choosing.
 
 In brief, this is the checklist you need to keep in mind: 
 
