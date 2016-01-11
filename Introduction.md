@@ -6,7 +6,7 @@ Big players like newspapers have successful subscription models for their premiu
 
 Onscribe provides an easy way to add subscriptions to any existing website.
 
-Whether you're a blogger or an artist, you work hard producing your content. And though it might be a labour of love, you deserve to get paid for your efforts.
+Whether you're a blogger or an artist, you work hard producing your content. And though it might be a labor of love, you deserve to get paid for your efforts.
 
 Research shows that many users are happy to pay for premium content, especially when they know that it may cease to be available if it's not supported.
 
