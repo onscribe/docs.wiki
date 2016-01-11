@@ -1,6 +1,6 @@
 ### Providers
 
-Providers are the payment gateways Onscribe can connect to, which facilitate with credit card processing and safekeeping all your sensitive financial details. 
+Providers are the payment gateways Onscribe can connect to. They facilitate credit card payments and help to safeguard your sensitive financial details. 
 
 #### Paypal
 
@@ -16,7 +16,7 @@ Continue reading the [Setup Guide](./providers:-setup-facebook)
 
 #### Stripe
 
-[Stripe](http://stripe.com) is a developer-oriented payment gateway which charges a fee of 2.9% + $0.35 per successful transaction. To use it it requires active & verified accounts from you and your subscribers. 
+[Stripe](http://stripe.com) is a developer-oriented payment gateway which charges a fee of 2.9% + $0.35 per successful transaction. To use it it, both you and your subscribers must have active and verified accounts Stripe accounts.
 
 Continue reading the [Setup Guide](./providers:-setup-stripe)
 
