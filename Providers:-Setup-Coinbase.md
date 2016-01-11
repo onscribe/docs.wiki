@@ -46,5 +46,5 @@ As usual, this is a one-time setup. You are now able to use this Coinbase provid
 * Coinbase uses the concept of a _button_ for subscriptions. Buttons are automatically created for you by Onscribe, using your product info.
 * The _Account name_ is optional but it you don't enter is explicitly the primary account will be assumed, which should validate from most merchants. 
 * The Coinbase API (v1) doesn't offer a way to cancel a subscription so your users will be redirected to the [Coinbase site](https://www.coinbase.com/recurring_payments).
-* A subscription can be paused and resumed with no downtime in accessing the premium content, is it's resumed before the subscription cycle ends.
+* A subscription can be paused and resumed with no downtime in accessing the premium content, if it's resumed before the subscription cycle ends.
 * Once a subscription is deleted from Coinbase there is no way to recover it.
