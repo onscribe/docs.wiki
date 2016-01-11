@@ -22,7 +22,7 @@ Continue reading the [Setup Guide](./providers:-setup-stripe)
 
 #### Coinbase
 
-[Coinbase](http://coinbase.com) is a bitcoin wallet and exchange service headquartered in San Francisco, California. To use it it requires active & verified accounts from you and your subscribers. 
+[Coinbase](http://coinbase.com) is a bitcoin wallet and exchange service headquartered in San Francisco, California. To use this service, both you and your subscribers must have active and verified accounts. 
 
 Continue reading the [Setup Guide](./providers:-setup-coinbase)
  
