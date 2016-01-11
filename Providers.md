@@ -16,7 +16,7 @@ Continue reading the [Setup Guide](./providers:-setup-facebook)
 
 #### Stripe
 
-[Stripe](http://stripe.com) is a developer-oriented payment gateway which charges a fee of 2.9% + $0.35 per successful transaction. To use it it, both you and your subscribers must have active and verified accounts Stripe accounts.
+[Stripe](http://stripe.com) is a developer-oriented payment gateway which charges a fee of 2.9% + $0.35 per successful transaction. To use this service, both you and your subscribers must have active and verified accounts.
 
 Continue reading the [Setup Guide](./providers:-setup-stripe)
 
