@@ -12,7 +12,7 @@ You can install it with npm using:
 ```
 npm install onscribe
 ```
-More information on the available options and methods is available in [the source code repo](https://github.com/onscribe/node)
+You can find more information on the available options and methods in [the source code repo](https://github.com/onscribe/node)
 
 #### PHP
 
