@@ -1,6 +1,6 @@
 ### API
 
-**Note:** The Onscribe API is currently available only in ```READ``` mode. As it is constantly updated some of the features described below may differ or even have been substituted. 
+**Note:** The Onscribe API is currently available only in ```READ``` mode. As it is constantly updated some of the features described below may differ or may even have been substituted. 
 
 ### Contents
 
