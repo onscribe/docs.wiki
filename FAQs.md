@@ -1,5 +1,5 @@
 ### Is is easy to setup?
-Yes! The easy to use Onscribe service allows you to setup and manage your subscription products. Simply enter the details of your service - a description, the payment amount and interval (for example $3 per month) and the payment method (Paypal or Google Wallet). This automatically generates just a few lines of code that you paste into your product page. This code generates the payment buttons that your happy subscribers will click to subscribe to your content, safely and easily.
+Yes! The easy to use Onscribe service allows you to setup and manage your subscription products. Simply enter the details of your service - a description, the payment amount and interval (for example $3 per month) and the payment method (Paypal, Facebook Credits, Stripe or Coinbase). This automatically generates just a few lines of code that you paste into your product page. This code generates the payment buttons that your happy subscribers will click to subscribe to your content, safely and easily.
 
 ### How do I get paid?
 You get paid directly via your chosen payment provider (currently Paypal, Facebook Credits, Stripe and Coinbase). We don't hold onto your money, and we don't charge a fee or commission.
