@@ -2,7 +2,7 @@
 
 ***Note:*** To take advantage of subscriptions and access the features outlined below you'll need to have a **Verified Business** account. 
 
-From your Paypal dashboard, go to the "Business Info" page from the top menu
+From your Paypal dashboard, go to the "My Business Info" page from the top menu
 
 ![Top menu option](http://cdn.onscri.be/media/docs/paypal-top_menu.png)
 
