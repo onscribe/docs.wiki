@@ -1,6 +1,6 @@
 ### Button Styles
 
-You can customize the subscription buttons to look in a variety of ways, so you can choose the one that may better fit your website design.
+For your convenience, we have created a number of built-in button styles, so that you can choose the ones that fit best in your website design.
 
 #### Regular icons
 
