@@ -4,7 +4,7 @@ API access is partitioned on the Product level and not the user level
 
 Products are meant to be the atomic level of API access 
 
-We do this for security reasons. Usually every site will have a different “product” attached to them . 
+We do this for security reasons. Usually every site will have a different “product” attached to them. 
 
 By granting API access per product we guarantee that no website will have access to data out of it jurisdiction. 
 
