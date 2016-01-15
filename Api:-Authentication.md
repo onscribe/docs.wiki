@@ -41,7 +41,7 @@ POST https://onscri.be/oauth/access_token
 |------|------|------------|
 |client_id | string | Required. The client ID you received from Onscribe when you registered.|
 |client_secret | string | Required. The client secret you received from Onscribe when you registered.|
-|code	string | Required. The code you received as a response to Step 1.|
+|code | string | Required. The code you received as a response to Step 1.|
 |redirect_uri | string | The URL in your app where users will be sent after authorization. See details below about redirect urls.|
 
 **Response**
